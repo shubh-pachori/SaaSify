@@ -1,0 +1,25 @@
+# .NET Core bin/obj folders
+**/bin/
+**/obj/
+
+# Node.js node_modules and builds
+**/node_modules/
+**/dist/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User-specific or sensitive settings (optional templates)
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
